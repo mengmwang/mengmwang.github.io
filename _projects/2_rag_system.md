@@ -11,5 +11,3 @@ A personal project: an end-to-end RAG Q&A system built over Orygen's publicly-pu
 Two bugs stood out during development: GPU memory contention between the embedding model and the LLM (fixed by pinning embeddings to CPU — negligible cost at 33M parameters), and a double-sigmoid bug in the reranker that was silently squashing all relevance scores toward 0.5 until traced and fixed.
 
 **Tech stack:** Python, FastAPI, hybrid retrieval (dense + BM25, reciprocal rank fusion), cross-encoder reranking, local LLM inference (Ollama), streaming (SSE)
-
-**GitHub:** [GITHUB LINK TBD]

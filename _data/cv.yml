@@ -1,7 +1,7 @@
 - title: Summary
   type: list
   contents:
-    - Data scientist with a research background (PhD, statistical signal processing), building predictive machine learning models, conducting statistical analyses, and developing LLM and GenAI pipelines and systems for extracting and synthesising evidence from clinical literature and unstructured research data. Core toolkit -- Python, R, SQL -- machine learning, explainable AI, and applied GenAI, including local LLM deployment for secure, scalable text analysis.
+    - Data scientist with a research background (PhD, statistical signal processing), building predictive machine learning models, conducting statistical analyses, and developing LLM and GenAI pipelines and systems for extracting and synthesising evidence from clinical literature and unstructured research data. Core toolkit — Python, R, SQL — machine learning, explainable AI, and applied GenAI, including local LLM deployment for secure, scalable text analysis.
 
 - title: Skills
   type: nested_list
@@ -34,17 +34,23 @@
   type: time_table
   contents:
     - title: Data Scientist
-      institution: Orygen, Centre for Youth Mental Health
-      year: Feb. 2023 - Present
+      institution: Quantium
+      year: Dec. 2026 - Present
       description:
-        - Build predictive machine learning models and conduct statistical analyses on large, complex clinical and survey datasets -- including a multimodal pipeline processing 175,000+ records (XGBoost, 0.86 ROC-AUC).
-        - Design and deliver applied GenAI systems, including LLM pipelines for evidence extraction and retrieval-based synthesis from clinical literature and unstructured research data -- using AI-assisted development to accelerate delivery while owning architecture and validation.
-        - Work across the full pipeline -- data cleaning, feature engineering, modelling -- and communicate results via dashboards, reports, and academic publications to technical and non-technical stakeholders.
+        - Work at Quantium Telstra, the joint venture between Quantium and Telstra, applying statistical modelling and machine learning to location data to develop data products and deliver actionable insights.
+    - title: Research Fellow / Data Scientist
+      institution: Orygen, Centre for Youth Mental Health, The University of Melbourne
+      year: Feb. 2023 - Dec. 2026
+      description:
+        - Conducted quantitative research on youth mental health using large-scale clinical, survey, and linked data, co-authoring 7 peer-reviewed journal papers on social determinants, service use, and clinical complexity.
+        - Built statistical and predictive models for research questions, including a multimodal machine learning pipeline combining structured clinical data with free text across 175,000+ records (XGBoost, 0.86 ROC-AUC).
+        - Developed and validated LLM pipelines for evidence extraction and cross-paper synthesis from clinical trial literature.
+        - Collaborated with clinicians, researchers, and policy makers on analysis plans, research papers, and policy briefings.
     - title: Data Science & Machine Learning Tutor (Casual)
       institution: The University of Melbourne
       year: Mar. 2019 - Nov. 2022
       description:
-        - Delivered 100+ practical tutorials across undergraduate and postgraduate courses in machine learning, data processing, and signals and systems -- covering data wrangling, NLP, supervised and unsupervised learning, and neural networks, with practical Python implementation.
+        - Delivered 100+ practical tutorials across undergraduate and postgraduate courses in machine learning, data processing, and signals and systems — covering data wrangling, NLP, supervised and unsupervised learning, and neural networks, with practical Python implementation.
     - title: Consulting Engineer
       institution: China Academy of Information and Communications Technology
       year: May 2015 - Apr. 2017
@@ -57,25 +63,25 @@
     - title: "Applied GenAI: Evidence Extraction & Cross-Paper Synthesis"
       description:
         - Designed an LLM-based pipeline extracting structured data from clinical trial literature using constrained, schema-driven prompts on a locally hosted model, achieving 92% successful extraction across a 600+ paper pilot corpus.
-        - Extended the system with a cross-paper synthesis layer -- vector retrieval, reranking, and map-reduce narrative synthesis -- to answer evidence questions spanning multiple papers rather than one document at a time.
-    - title: Retrieval-Augmented Generation System for Internal Training Resources
+        - Extended the system with a cross-paper synthesis layer — vector retrieval, reranking, and map-reduce narrative synthesis — to answer evidence questions spanning multiple papers rather than one document at a time.
+    - title: Retrieval-Augmented Generation System for Public Training Resources (Personal Project)
       description:
-        - "Architected an end-to-end RAG application: web crawler and document ingestion, heading-aware chunking, hybrid dense + BM25 retrieval with reciprocal rank fusion, and cross-encoder reranking."
+        - "Architected an end-to-end RAG application over publicly available training resources: web crawler and document ingestion, heading-aware chunking, hybrid dense + BM25 retrieval with reciprocal rank fusion, and cross-encoder reranking."
         - Delivered grounded, citation-backed answers via a FastAPI backend with streaming responses; supports both local LLM inference and cloud API fallback.
     - title: Multimodal Outcome Prediction from Linked Multi-Source Data
       description:
         - Built a multimodal XGBoost pipeline integrating structured clinical data with text-derived features from unstructured free-text, predicting outcomes across 175,000+ records with ROC-AUC of 0.86.
-        - Constructed geospatial and temporal features -- including haversine distances from linked SA1 geodata and rolling history counts (30- and 90-day windows) -- executed on an Azure cloud virtual machine.
+        - Constructed geospatial and temporal features — including haversine distances from linked SA1 geodata and rolling history counts (30- and 90-day windows) — executed on an Azure cloud virtual machine.
 
 - title: Education
   type: time_table
   contents:
-    - title: Doctor of Philosophy (PhD) -- Statistical Signal Processing
+    - title: Doctor of Philosophy (PhD) — Statistical Signal Processing
       institution: The University of Melbourne
       year: 2017 - 2023
-    - title: Master of Science (MSc)
+    - title: Master of Science (MSc) — Image and Video Communication and Signal Processing
       institution: University of Bristol
       year: 2013 - 2014
-    - title: Bachelor of Engineering (BEng)
+    - title: Bachelor of Engineering (BEng) — Telecommunications Engineering with Management
       institution: Beijing University of Posts and Telecommunications
       year: 2009 - 2013

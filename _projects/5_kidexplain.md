@@ -3,10 +3,11 @@ layout: page
 title: KidExplain
 description: Local-first web app using an LLM to translate concepts into age-appropriate language for children.
 importance: 5
+github: https://github.com/mengmwang/kid-explain-app
 category: fun
 ---
 
-A personal project: a local-first web app that uses an LLM to translate any concept into age-appropriate language for children — type a question like _"Why is the sky blue?"_ and get back an explanation tuned to the child's age group. Runs entirely on-device via [Ollama](https://ollama.com), so no data ever leaves the machine.
+A personal project: a local-first web app that uses an LLM to translate any concept into age-appropriate language for children — type a question like _"Why is the sky blue?"_ and get back an explanation tuned to the child's age group. By default it runs entirely on-device via [Ollama](https://ollama.com), so no data leaves the machine.
 
 **Features**
 
@@ -21,4 +22,4 @@ A FastAPI backend exposes a single `POST /api/explain` endpoint that builds an a
 
 **Tech stack:** React, Vite, TypeScript, Tailwind CSS, FastAPI, Ollama
 
-**GitHub:** [GITHUB LINK TBD]
+**GitHub:** [mengmwang/kid-explain-app](https://github.com/mengmwang/kid-explain-app)
