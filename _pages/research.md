@@ -2,30 +2,36 @@
 layout: page
 permalink: /research/
 title: Research
-description: Publications, Research and Teaching
+description: Research, Publications and Teaching
 nav: true
 nav_order: 2
 ---
 
-<!-- _pages/publications.md -->
+## Research
 
-## Publications
+#### Postdoctoral: Data-Driven Research in Youth Mental Health
 
-{% include bib_search.liquid %}
+_Orygen, Centre for Youth Mental Health, The University of Melbourne, February 2023 - December 2026_
 
-<div class="publications">
+Understanding the mental health needs of young people, and how services can better support them, requires evidence from large and complex data sources. This research uses large-scale clinical, survey and linked data to study youth mental health in Australia, in collaboration with clinicians, researchers and policy makers. The findings contribute to research papers, reports and policy briefings.
 
-{% bibliography %}
+**Statistical Analysis**
 
-</div>
+Social and economic circumstances are closely related to young people's mental health, and these relationships can change over time. This work applies statistical analysis to examine these changes, including differences in psychological distress between tertiary students and their working peers, inequities in access to support in education, and recovery among young people using early psychosis services. It also contributes to the use of linked population data for understanding how young people use health services.
+
+**Machine Learning**
+
+Young people seek help for a wide range of reasons, and their needs are difficult to capture with a single measure. This work applies machine learning to large-scale mental health data, using data-driven approaches to describe the clinical complexity of young people seeking help, and combining multiple data sources to predict outcomes. It also includes practical guidance on clustering methods for researchers.
+
+**Natural Language Processing and AI**
+
+Much of the information in mental health research is recorded as free text, such as clinical notes, survey responses and published papers, which is time-consuming to analyse manually. This work develops natural language processing and large language model methods to turn text into usable evidence. Applications include deriving information from free text for predictive modelling, identifying themes in open-ended survey responses, and extracting and synthesising evidence from clinical trial literature. The focus is on protecting privacy and validating the results against existing reference data.
 
 <br>
 
-## Research
+#### PhD: Signal Analysis Techniques for Resting State Functional Near-Infrared Spectroscopy
 
-#### Signal Analysis Techniques for Resting State Functional Near-Infrared Spectroscopy
-
-_April 2017 - December 2022_
+_The University of Melbourne, April 2017 - December 2022_
 
 [Functional Near-InfraRed Spectroscopy (fNIRS)](https://en.wikipedia.org/wiki/Functional_near-infrared_spectroscopy) has widespread acceptance as a non-invasive neuroimaging modality of monitoring cerebral perfusion and brain functional activities. It offers advantages such as safety, affordability and portability. FNIRS uses light in near infra-red spectrum (600-900nm) to penetrate human brain tissue and estimates the oxygenation condition based on the proportion of light absorbed. The focus for the research is signal processing methods used in fNIRS.
 
@@ -43,11 +49,17 @@ Functional Near-Infrared Spectroscopy (fNIRS) signals are contaminated by variou
 
 <br>
 
-#### A Very Low Complexity Reduced Reference Video Quality Metric
+<!-- _pages/publications.md -->
 
-_June 2014 - December 2014_
+## Publications
 
-This paper presents a reduced reference video quality metric that exploits contrast and motion sensitivity characteristics of the HVS to perform a spatio-temporal selection of reference data. Spatio-temporal selection is realised through mapping of wavelet subbands to contrast sensitivity and through motion analysis. The proposed method is integrated with a modified SSIM-based framework to produce STIS-SSIM, a very low complexity reduced reference metric. The metric is shown to offer significant performance improvement over many existing full reference and reduced reference video quality metrics when tested on the LIVE video database.
+{% include bib_search.liquid %}
+
+<div class="publications">
+
+{% bibliography %}
+
+</div>
 
 <br>
 

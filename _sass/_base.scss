@@ -708,7 +708,7 @@ footer.sticky-bottom {
 // Publications
 
 .publications {
-  margin-top: 2rem;
+  margin-top: 1rem;
 
   h1 {
     color: var(--global-theme-color);
@@ -729,8 +729,10 @@ footer.sticky-bottom {
   h2.bibliography {
     color: var(--global-divider-color);
     border-top: 1px solid var(--global-divider-color);
-    padding-top: 1rem;
-    margin-top: 2rem;
+    padding-top: 0.25rem;
+    margin-top: 0.75rem;
+    margin-bottom: 0.25rem;
+    font-size: 1.1rem;
     text-align: right;
   }
 
@@ -740,7 +742,20 @@ footer.sticky-bottom {
     margin-top: 0;
 
     li {
-      margin-bottom: 1rem;
+      margin-bottom: 0.5rem;
+      font-size: 0.875rem;
+      line-height: 1.4;
+
+      // Compact entries: authors, venue and links share one line
+      .author,
+      .periodical,
+      .links {
+        display: inline;
+      }
+
+      .periodical::before {
+        content: "· ";
+      }
 
       .preview {
       }
@@ -804,11 +819,10 @@ footer.sticky-bottom {
         a.btn {
           color: var(--global-text-color);
           border: 1px solid var(--global-text-color);
-          padding-left: 1rem;
-          padding-right: 1rem;
-          padding-top: 0.25rem;
-          padding-bottom: 0.25rem;
-          margin-left: 0;
+          padding: 0 0.4rem;
+          margin: 0 0 0 0.25rem;
+          font-size: 0.7rem;
+          line-height: 1.4;
 
           &:hover {
             color: var(--global-theme-color);
